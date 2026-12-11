@@ -107,7 +107,14 @@ The `website/` folder holds a simple static page for EarTune and the privacy
 policy that Google Play asks for. It is live on a temporary Hostinger domain:
 
 - Home: https://wholesome-goldenrod-termite-83.hostingersite.com/
+- Web preview of the app (pretend devices, no real sound change):
+  https://wholesome-goldenrod-termite-83.hostingersite.com/app/
 - Privacy policy (paste this link into the Play Console):
   https://wholesome-goldenrod-termite-83.hostingersite.com/privacy.html
 
 Deploy details are saved in `.hostinger/site.json`.
+
+To rebuild the web preview: `flutter build web --release --base-href /app/ --no-web-resources-cdn`,
+then put `build/web` into the site's `app/` folder next to the `website/` files.
+In a browser the app uses `lib/services/demo_channel.dart` (pretend devices)
+instead of the real Android equalizer.
