@@ -100,3 +100,14 @@ Flutter screens (lib/)  ──MethodChannel "eartune/equalizer"──►  MainAc
 - **Phone killers.** Some phones close background apps aggressively. If
   auto-switching stops after a while, set EarTune's battery setting to
   "Unrestricted" / "No restrictions".
+
+## Website (landing page + privacy policy)
+
+The `website/` folder holds a simple static page for EarTune and the privacy
+policy that Google Play asks for. It is live on a temporary Hostinger domain:
+
+- Home: https://wholesome-goldenrod-termite-83.hostingersite.com/
+- Privacy policy (paste this link into the Play Console):
+  https://wholesome-goldenrod-termite-83.hostingersite.com/privacy.html
+
+Deploy details are saved in `.hostinger/site.json`.
