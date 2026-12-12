@@ -1,0 +1,13 @@
+# Server settings for the EarTune website (Hostinger / LiteSpeed / Apache).
+
+# 1. Tell browsers the correct file types. Without the wasm line, the
+#    web preview of the app stays a blank white page.
+AddType application/wasm .wasm
+AddType text/javascript .js .mjs
+AddType application/json .json
+
+# 2. Always check for a newer version of these small "starter" files, so a
+#    new deploy shows up straight away instead of an old cached copy.
+<FilesMatch "(index\.html|flutter_bootstrap\.js|flutter_service_worker\.js|version\.json)$">
+  Header set Cache-Control "no-cache"
+</FilesMatch>
